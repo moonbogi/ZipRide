@@ -1,0 +1,547 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0E24F658B78B2BBD77D21063 /* RIBsCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 234AFAE8EB9E169F70AC0D9E /* RIBsCore.swift */; };
+		1358881E426292D3E962BCF1 /* TripSummaryRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE87CAE76B1A26250195906C /* TripSummaryRouter.swift */; };
+		179A26F3FAE6BF435A62CFCE /* VehicleDetailInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31CA984ABE4EE2D021FD5943 /* VehicleDetailInteractor.swift */; };
+		1D780E80C2935386C5158D61 /* UnlockRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0E815771D348C8C91F2CE73 /* UnlockRouter.swift */; };
+		1E73A0D9B86B46F2690AAC71 /* ActiveRideInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F82493B33CAF25EDDDE5C370 /* ActiveRideInteractor.swift */; };
+		1F2F66B9FB44E9DACBC92DCC /* MapInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8233294878FDA4284BF7F66 /* MapInteractor.swift */; };
+		24ED5FD08785135DF98F527F /* Trip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 304DC405C67491A5660E8985 /* Trip.swift */; };
+		2D1B1FEF2C28B9FE3AC45A89 /* UnlockInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE7F1453AEB689EEB9214463 /* UnlockInteractor.swift */; };
+		37A9DD1522E632FC24EAC7E3 /* VehicleDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD15F09A1047E9C2F0D778E9 /* VehicleDetailViewController.swift */; };
+		37D703C379596AD17E53E380 /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6C3EABBF0EFC7C5CE0B14F4 /* LocationService.swift */; };
+		53693882950ACC29F85DEAB0 /* UnlockBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBBC6BC96B2C25818360934F /* UnlockBuilder.swift */; };
+		56D675717C112C66F143BA98 /* MapInteractor+ChildListeners.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81D384BC6BBC0AD11F0E3F4 /* MapInteractor+ChildListeners.swift */; };
+		5A2B11CAA6CB701340E2EE1D /* RootRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ECA92E16EC1A10B76651257 /* RootRouter.swift */; };
+		5DA6FF906CD363406370EC59 /* ActiveRideRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6F59CD3388962F2FCD5F2AA /* ActiveRideRouter.swift */; };
+		66A1FB1ADB1318734215A323 /* TripSummaryBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A81F19491692D2C56A13AB8D /* TripSummaryBuilder.swift */; };
+		7510B463B978EF894ECC221A /* TripSummaryViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04E124A0371E1D578335ECEB /* TripSummaryViewController.swift */; };
+		773A0C289941AB3069B0D85B /* VehicleDetailRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E89E25A8C01A9390A3242CF /* VehicleDetailRouter.swift */; };
+		8451FE9631A317EA5CD4A202 /* UnlockViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEC3571C4890ECF7ACC46519 /* UnlockViewController.swift */; };
+		8E15DF338B8F72585A3F0450 /* RideService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C995CBC8E75E3EF6B5D299E /* RideService.swift */; };
+		9669F1439692A6CA3658F70F /* MapBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07C1360FA45132AA40266C80 /* MapBuilder.swift */; };
+		9FAAB7A6597EBD1B0B9AE087 /* MapRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A5144273F4233152DE2848D /* MapRouter.swift */; };
+		A1615D66896C07F089784EB4 /* ActiveRideBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5D0F446FC5C084DD1A2E385 /* ActiveRideBuilder.swift */; };
+		B9DFF830F05C59DE721CCEFC /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0F324BC0C86ACB911257FC9 /* AppDelegate.swift */; };
+		BC5F7596E94C47BDE73101CF /* TripSummaryInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80CFA33FD8AF5F9BBE60BF70 /* TripSummaryInteractor.swift */; };
+		C9AAF24A0676F881774EA707 /* MapViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8085E580D27593DF8212A57E /* MapViewController.swift */; };
+		C9EAF66F6485BDB5C6631071 /* ActiveRideViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E200B75E29974CDB3F78A530 /* ActiveRideViewController.swift */; };
+		E5DC7D20AD22CD2438B0F446 /* BLEService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00C0676344A54F9E09349389 /* BLEService.swift */; };
+		E82BACBA7A8EDDDAD6808099 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 80B47283B43C276D99994223 /* Assets.xcassets */; };
+		EBA6288B17850422D4F1D16D /* VehicleDetailBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A976ABC2C1BAE042702A7B47 /* VehicleDetailBuilder.swift */; };
+		ECB8A81D3FFEDD7FE23B7B6C /* RootInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23F9F2BC12FF82036C9B2458 /* RootInteractor.swift */; };
+		EFA53E226AD7E447D8D7A665 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4608B2A698FD5BEF129E0C8 /* SceneDelegate.swift */; };
+		F8D9CEE2802399EF42B4BE01 /* Vehicle.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE54DA1EF78FFB99A1AAD149 /* Vehicle.swift */; };
+		FAB8A488F2CC1C2739CBAB1D /* RootBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200EA6A7D8BAFC6EDBFD8821 /* RootBuilder.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		00C0676344A54F9E09349389 /* BLEService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BLEService.swift; sourceTree = "<group>"; };
+		019FE2E8C6D8867509029F04 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		04E124A0371E1D578335ECEB /* TripSummaryViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripSummaryViewController.swift; sourceTree = "<group>"; };
+		07C1360FA45132AA40266C80 /* MapBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapBuilder.swift; sourceTree = "<group>"; };
+		0A5144273F4233152DE2848D /* MapRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapRouter.swift; sourceTree = "<group>"; };
+		200EA6A7D8BAFC6EDBFD8821 /* RootBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootBuilder.swift; sourceTree = "<group>"; };
+		234AFAE8EB9E169F70AC0D9E /* RIBsCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RIBsCore.swift; sourceTree = "<group>"; };
+		23F9F2BC12FF82036C9B2458 /* RootInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootInteractor.swift; sourceTree = "<group>"; };
+		2E89E25A8C01A9390A3242CF /* VehicleDetailRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehicleDetailRouter.swift; sourceTree = "<group>"; };
+		304DC405C67491A5660E8985 /* Trip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Trip.swift; sourceTree = "<group>"; };
+		31CA984ABE4EE2D021FD5943 /* VehicleDetailInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehicleDetailInteractor.swift; sourceTree = "<group>"; };
+		4ECA92E16EC1A10B76651257 /* RootRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootRouter.swift; sourceTree = "<group>"; };
+		8085E580D27593DF8212A57E /* MapViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapViewController.swift; sourceTree = "<group>"; };
+		80B47283B43C276D99994223 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		80CFA33FD8AF5F9BBE60BF70 /* TripSummaryInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripSummaryInteractor.swift; sourceTree = "<group>"; };
+		9C995CBC8E75E3EF6B5D299E /* RideService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideService.swift; sourceTree = "<group>"; };
+		A0F324BC0C86ACB911257FC9 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A6F59CD3388962F2FCD5F2AA /* ActiveRideRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveRideRouter.swift; sourceTree = "<group>"; };
+		A81F19491692D2C56A13AB8D /* TripSummaryBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripSummaryBuilder.swift; sourceTree = "<group>"; };
+		A976ABC2C1BAE042702A7B47 /* VehicleDetailBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehicleDetailBuilder.swift; sourceTree = "<group>"; };
+		AE7F1453AEB689EEB9214463 /* UnlockInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnlockInteractor.swift; sourceTree = "<group>"; };
+		B03F3BB92AE4D2707B5852CF /* ZipRide.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ZipRide.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B0E815771D348C8C91F2CE73 /* UnlockRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnlockRouter.swift; sourceTree = "<group>"; };
+		BE87CAE76B1A26250195906C /* TripSummaryRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripSummaryRouter.swift; sourceTree = "<group>"; };
+		CBBC6BC96B2C25818360934F /* UnlockBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnlockBuilder.swift; sourceTree = "<group>"; };
+		CD15F09A1047E9C2F0D778E9 /* VehicleDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehicleDetailViewController.swift; sourceTree = "<group>"; };
+		CEC3571C4890ECF7ACC46519 /* UnlockViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnlockViewController.swift; sourceTree = "<group>"; };
+		D4608B2A698FD5BEF129E0C8 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		D5D0F446FC5C084DD1A2E385 /* ActiveRideBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveRideBuilder.swift; sourceTree = "<group>"; };
+		D8233294878FDA4284BF7F66 /* MapInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapInteractor.swift; sourceTree = "<group>"; };
+		DA1C5AEFFD71DC5477A0D88C /* ZipRide.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ZipRide.entitlements; sourceTree = "<group>"; };
+		E200B75E29974CDB3F78A530 /* ActiveRideViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveRideViewController.swift; sourceTree = "<group>"; };
+		E6C3EABBF0EFC7C5CE0B14F4 /* LocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationService.swift; sourceTree = "<group>"; };
+		E81D384BC6BBC0AD11F0E3F4 /* MapInteractor+ChildListeners.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MapInteractor+ChildListeners.swift"; sourceTree = "<group>"; };
+		EE54DA1EF78FFB99A1AAD149 /* Vehicle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vehicle.swift; sourceTree = "<group>"; };
+		F82493B33CAF25EDDDE5C370 /* ActiveRideInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveRideInteractor.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		14B339F42F132BBE9883FB6A /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				234AFAE8EB9E169F70AC0D9E /* RIBsCore.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		1B0F86E6D0C2026A17824BBC /* ZipRide */ = {
+			isa = PBXGroup;
+			children = (
+				80B47283B43C276D99994223 /* Assets.xcassets */,
+				019FE2E8C6D8867509029F04 /* Info.plist */,
+				DA1C5AEFFD71DC5477A0D88C /* ZipRide.entitlements */,
+			);
+			name = ZipRide;
+			path = ZipRide;
+			sourceTree = "<group>";
+		};
+		1FCECEE6BB91032158795736 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				00C0676344A54F9E09349389 /* BLEService.swift */,
+				E6C3EABBF0EFC7C5CE0B14F4 /* LocationService.swift */,
+				9C995CBC8E75E3EF6B5D299E /* RideService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		2FC078EAE890695729AD752F /* TripSummary */ = {
+			isa = PBXGroup;
+			children = (
+				A81F19491692D2C56A13AB8D /* TripSummaryBuilder.swift */,
+				80CFA33FD8AF5F9BBE60BF70 /* TripSummaryInteractor.swift */,
+				BE87CAE76B1A26250195906C /* TripSummaryRouter.swift */,
+				04E124A0371E1D578335ECEB /* TripSummaryViewController.swift */,
+			);
+			path = TripSummary;
+			sourceTree = "<group>";
+		};
+		37A5A4744F9A926B84910C20 /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				200EA6A7D8BAFC6EDBFD8821 /* RootBuilder.swift */,
+				23F9F2BC12FF82036C9B2458 /* RootInteractor.swift */,
+				4ECA92E16EC1A10B76651257 /* RootRouter.swift */,
+			);
+			path = Root;
+			sourceTree = "<group>";
+		};
+		635772B77CF7F751E3DB1020 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				EA970F30982236B2DC92CF86 /* App */,
+				97C82A14F6BF6C8EAF10EA01 /* Models */,
+				F7857DEE92777BBA20C9C7CB /* RIBs */,
+				1FCECEE6BB91032158795736 /* Services */,
+			);
+			name = Sources;
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		8F8A3D53FD5A3615C75C9B86 /* VehicleDetail */ = {
+			isa = PBXGroup;
+			children = (
+				A976ABC2C1BAE042702A7B47 /* VehicleDetailBuilder.swift */,
+				31CA984ABE4EE2D021FD5943 /* VehicleDetailInteractor.swift */,
+				2E89E25A8C01A9390A3242CF /* VehicleDetailRouter.swift */,
+				CD15F09A1047E9C2F0D778E9 /* VehicleDetailViewController.swift */,
+			);
+			path = VehicleDetail;
+			sourceTree = "<group>";
+		};
+		97C82A14F6BF6C8EAF10EA01 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				304DC405C67491A5660E8985 /* Trip.swift */,
+				EE54DA1EF78FFB99A1AAD149 /* Vehicle.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		ABD67554501FF9A8DFAA6C1B = {
+			isa = PBXGroup;
+			children = (
+				635772B77CF7F751E3DB1020 /* Sources */,
+				1B0F86E6D0C2026A17824BBC /* ZipRide */,
+				FD4FBF5A36D7071D9DBA1A0C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C2FBCB48B6A27B1994FE9406 /* ActiveRide */ = {
+			isa = PBXGroup;
+			children = (
+				D5D0F446FC5C084DD1A2E385 /* ActiveRideBuilder.swift */,
+				F82493B33CAF25EDDDE5C370 /* ActiveRideInteractor.swift */,
+				A6F59CD3388962F2FCD5F2AA /* ActiveRideRouter.swift */,
+				E200B75E29974CDB3F78A530 /* ActiveRideViewController.swift */,
+			);
+			path = ActiveRide;
+			sourceTree = "<group>";
+		};
+		EA970F30982236B2DC92CF86 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A0F324BC0C86ACB911257FC9 /* AppDelegate.swift */,
+				D4608B2A698FD5BEF129E0C8 /* SceneDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		F4D26E30358A9D060C1589D4 /* Map */ = {
+			isa = PBXGroup;
+			children = (
+				07C1360FA45132AA40266C80 /* MapBuilder.swift */,
+				D8233294878FDA4284BF7F66 /* MapInteractor.swift */,
+				E81D384BC6BBC0AD11F0E3F4 /* MapInteractor+ChildListeners.swift */,
+				0A5144273F4233152DE2848D /* MapRouter.swift */,
+				8085E580D27593DF8212A57E /* MapViewController.swift */,
+			);
+			path = Map;
+			sourceTree = "<group>";
+		};
+		F7857DEE92777BBA20C9C7CB /* RIBs */ = {
+			isa = PBXGroup;
+			children = (
+				C2FBCB48B6A27B1994FE9406 /* ActiveRide */,
+				14B339F42F132BBE9883FB6A /* Core */,
+				F4D26E30358A9D060C1589D4 /* Map */,
+				37A5A4744F9A926B84910C20 /* Root */,
+				2FC078EAE890695729AD752F /* TripSummary */,
+				FED0FEE81F83BE735FD9778E /* Unlock */,
+				8F8A3D53FD5A3615C75C9B86 /* VehicleDetail */,
+			);
+			path = RIBs;
+			sourceTree = "<group>";
+		};
+		FD4FBF5A36D7071D9DBA1A0C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B03F3BB92AE4D2707B5852CF /* ZipRide.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FED0FEE81F83BE735FD9778E /* Unlock */ = {
+			isa = PBXGroup;
+			children = (
+				CBBC6BC96B2C25818360934F /* UnlockBuilder.swift */,
+				AE7F1453AEB689EEB9214463 /* UnlockInteractor.swift */,
+				B0E815771D348C8C91F2CE73 /* UnlockRouter.swift */,
+				CEC3571C4890ECF7ACC46519 /* UnlockViewController.swift */,
+			);
+			path = Unlock;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6FD45207B7716E094CFC80B9 /* ZipRide */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E85BAE492F19AEC4A04C4D1D /* Build configuration list for PBXNativeTarget "ZipRide" */;
+			buildPhases = (
+				058678B84411172A519ED2F2 /* Sources */,
+				B56400B9EE0D4DB2BFBB556A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ZipRide;
+			packageProductDependencies = (
+			);
+			productName = ZipRide;
+			productReference = B03F3BB92AE4D2707B5852CF /* ZipRide.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8F95F3DF1A4C209635536713 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					6FD45207B7716E094CFC80B9 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = F4D06BC676D2622AC904E506 /* Build configuration list for PBXProject "ZipRide" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = ABD67554501FF9A8DFAA6C1B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6FD45207B7716E094CFC80B9 /* ZipRide */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B56400B9EE0D4DB2BFBB556A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E82BACBA7A8EDDDAD6808099 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		058678B84411172A519ED2F2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1615D66896C07F089784EB4 /* ActiveRideBuilder.swift in Sources */,
+				1E73A0D9B86B46F2690AAC71 /* ActiveRideInteractor.swift in Sources */,
+				5DA6FF906CD363406370EC59 /* ActiveRideRouter.swift in Sources */,
+				C9EAF66F6485BDB5C6631071 /* ActiveRideViewController.swift in Sources */,
+				B9DFF830F05C59DE721CCEFC /* AppDelegate.swift in Sources */,
+				E5DC7D20AD22CD2438B0F446 /* BLEService.swift in Sources */,
+				37D703C379596AD17E53E380 /* LocationService.swift in Sources */,
+				9669F1439692A6CA3658F70F /* MapBuilder.swift in Sources */,
+				56D675717C112C66F143BA98 /* MapInteractor+ChildListeners.swift in Sources */,
+				1F2F66B9FB44E9DACBC92DCC /* MapInteractor.swift in Sources */,
+				9FAAB7A6597EBD1B0B9AE087 /* MapRouter.swift in Sources */,
+				C9AAF24A0676F881774EA707 /* MapViewController.swift in Sources */,
+				0E24F658B78B2BBD77D21063 /* RIBsCore.swift in Sources */,
+				8E15DF338B8F72585A3F0450 /* RideService.swift in Sources */,
+				FAB8A488F2CC1C2739CBAB1D /* RootBuilder.swift in Sources */,
+				ECB8A81D3FFEDD7FE23B7B6C /* RootInteractor.swift in Sources */,
+				5A2B11CAA6CB701340E2EE1D /* RootRouter.swift in Sources */,
+				EFA53E226AD7E447D8D7A665 /* SceneDelegate.swift in Sources */,
+				24ED5FD08785135DF98F527F /* Trip.swift in Sources */,
+				66A1FB1ADB1318734215A323 /* TripSummaryBuilder.swift in Sources */,
+				BC5F7596E94C47BDE73101CF /* TripSummaryInteractor.swift in Sources */,
+				1358881E426292D3E962BCF1 /* TripSummaryRouter.swift in Sources */,
+				7510B463B978EF894ECC221A /* TripSummaryViewController.swift in Sources */,
+				53693882950ACC29F85DEAB0 /* UnlockBuilder.swift in Sources */,
+				2D1B1FEF2C28B9FE3AC45A89 /* UnlockInteractor.swift in Sources */,
+				1D780E80C2935386C5158D61 /* UnlockRouter.swift in Sources */,
+				8451FE9631A317EA5CD4A202 /* UnlockViewController.swift in Sources */,
+				F8D9CEE2802399EF42B4BE01 /* Vehicle.swift in Sources */,
+				EBA6288B17850422D4F1D16D /* VehicleDetailBuilder.swift in Sources */,
+				179A26F3FAE6BF435A62CFCE /* VehicleDetailInteractor.swift in Sources */,
+				773A0C289941AB3069B0D85B /* VehicleDetailRouter.swift in Sources */,
+				37A9DD1522E632FC24EAC7E3 /* VehicleDetailViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		311C3D8BD45042DC607BA762 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ZipRide/ZipRide.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = ZipRide/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.zipride;
+				PRODUCT_NAME = ZipRide;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		37044D75EDC051A614CB87CA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		59DAA370EB5AE61C87B02509 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		B4F0123997D872B66E5B504B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ZipRide/ZipRide.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = ZipRide/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.zipride;
+				PRODUCT_NAME = ZipRide;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E85BAE492F19AEC4A04C4D1D /* Build configuration list for PBXNativeTarget "ZipRide" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				311C3D8BD45042DC607BA762 /* Debug */,
+				B4F0123997D872B66E5B504B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F4D06BC676D2622AC904E506 /* Build configuration list for PBXProject "ZipRide" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				37044D75EDC051A614CB87CA /* Debug */,
+				59DAA370EB5AE61C87B02509 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8F95F3DF1A4C209635536713 /* Project object */;
+}
